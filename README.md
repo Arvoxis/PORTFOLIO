@@ -9,6 +9,8 @@
 
 *A cyanotype engineering drawing set: a real 3D drone, its exploded assembly and a tower inspection.*
 
+**[Live site → rakshitsinhacse.vercel.app](https://rakshitsinhacse.vercel.app)**
+
 </div>
 
 ---
